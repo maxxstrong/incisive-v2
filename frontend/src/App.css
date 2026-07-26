@@ -1,0 +1,5 @@
+/* App-level styles intentionally minimal — institutional aesthetic lives in index.css */
+.App {
+    min-height: 100vh;
+    background: #ffffff;
+}

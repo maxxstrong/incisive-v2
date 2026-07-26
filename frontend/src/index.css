@@ -1,0 +1,156 @@
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=IBM+Plex+Sans:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body {
+    margin: 0;
+    background: #ffffff;
+    color: #0f172a;
+    font-family: "IBM Plex Sans", system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-feature-settings: "ss01", "cv11";
+}
+
+.font-serif-display {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-feature-settings: "lnum";
+}
+
+.font-mono-fine {
+    font-family: "IBM Plex Mono", ui-monospace, monospace;
+}
+
+.tracking-institutional {
+    letter-spacing: 0.22em;
+}
+
+@layer base {
+    :root {
+        --background: 0 0% 100%;
+        --foreground: 222 47% 6%;
+        --card: 0 0% 100%;
+        --card-foreground: 222 47% 6%;
+        --popover: 0 0% 100%;
+        --popover-foreground: 222 47% 6%;
+        --primary: 222 47% 4%;
+        --primary-foreground: 0 0% 100%;
+        --secondary: 210 40% 96%;
+        --secondary-foreground: 222 47% 6%;
+        --muted: 210 40% 96%;
+        --muted-foreground: 215 16% 47%;
+        --accent: 210 40% 96%;
+        --accent-foreground: 222 47% 6%;
+        --destructive: 0 70% 41%;
+        --destructive-foreground: 0 0% 98%;
+        --border: 214 32% 91%;
+        --input: 214 32% 91%;
+        --ring: 222 47% 4%;
+        --radius: 0px;
+    }
+}
+
+@layer base {
+    * {
+        @apply border-border;
+    }
+    body {
+        @apply bg-background text-foreground;
+    }
+    ::selection {
+        background: #0f172a;
+        color: #ffffff;
+    }
+}
+
+/* Subtle institutional grain */
+.surface-grain {
+    position: relative;
+}
+.surface-grain::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0.03;
+    background-image: radial-gradient(
+        circle at 1px 1px,
+        #0f172a 1px,
+        transparent 0
+    );
+    background-size: 6px 6px;
+}
+
+.divider-rule {
+    height: 1px;
+    background: linear-gradient(
+        to right,
+        transparent,
+        rgba(15, 23, 42, 0.18),
+        transparent
+    );
+}
+
+@keyframes ring-draw {
+    from {
+        stroke-dashoffset: 1000;
+    }
+}
+.ring-animate {
+    animation: ring-draw 1.6s cubic-bezier(0.65, 0, 0.35, 1) both;
+}
+
+@keyframes fade-up {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.fade-up {
+    animation: fade-up 0.7s ease-out both;
+}
+.delay-100 {
+    animation-delay: 100ms;
+}
+.delay-200 {
+    animation-delay: 200ms;
+}
+.delay-300 {
+    animation-delay: 300ms;
+}
+
+/* Recording pulse */
+@keyframes rec-pulse {
+    0%,
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+    50% {
+        opacity: 0.4;
+        transform: scale(0.85);
+    }
+}
+.rec-pulse {
+    animation: rec-pulse 1.4s ease-in-out infinite;
+}
+
+/* Screen-reader only */
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}

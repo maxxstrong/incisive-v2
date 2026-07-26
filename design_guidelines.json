@@ -1,0 +1,106 @@
+{
+  "theme": "light",
+  "archetype": "4_swiss_high_contrast",
+  "brand_name": "IncisiveHQ",
+  "typography": {
+    "heading_font": "Cormorant Garamond",
+    "body_font": "IBM Plex Sans",
+    "import_url": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=IBM+Plex+Sans:wght@300;400;500;600;700&display=swap",
+    "hierarchy": {
+      "h1": "text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-slate-950",
+      "h2": "text-2xl sm:text-3xl lg:text-4xl font-semibold tracking-tight text-slate-900",
+      "h3": "text-xl sm:text-2xl font-medium text-slate-800",
+      "body": "text-base leading-relaxed text-slate-700",
+      "small": "text-sm tracking-wide text-slate-500 uppercase",
+      "overline": "text-xs tracking-[0.2em] uppercase font-semibold text-slate-500"
+    }
+  },
+  "colors": {
+    "primary": {
+      "DEFAULT": "#0A0A0A",
+      "foreground": "#FFFFFF"
+    },
+    "background": {
+      "DEFAULT": "#FFFFFF",
+      "subtle": "#F8FAFC"
+    },
+    "surface": {
+      "DEFAULT": "#FFFFFF",
+      "muted": "#F1F5F9",
+      "border": "#E2E8F0"
+    },
+    "accent": {
+      "DEFAULT": "#1E293B",
+      "foreground": "#FFFFFF"
+    },
+    "status": {
+      "success": "#047857",
+      "warning": "#B45309",
+      "error": "#B91C1C",
+      "info": "#0369A1"
+    }
+  },
+  "layout_and_spacing": {
+    "spacing_scale": "generous",
+    "container_padding": "p-8 md:p-12 lg:p-16",
+    "card_padding": "p-6 sm:p-8",
+    "border_radius": "rounded-none",
+    "bento_grid": {
+      "mode": "CONTROL_ROOM",
+      "gap": "gap-6 lg:gap-8",
+      "description": "Grid items must stretch to match heights. High density but generous padding."
+    }
+  },
+  "components": {
+    "circular_indicator": {
+      "description": "Massive circular progress ring showing the Overall Placement Readiness Score. Use Recharts PieChart or custom SVG. Monochromatic (slate to black). Number inside must be extremely large and elegant (Cormorant Garamond).",
+      "style_classes": "w-64 h-64 md:w-80 md:h-80 mx-auto flex items-center justify-center relative",
+      "text_classes": "text-6xl md:text-7xl font-bold tracking-tighter absolute inset-0 flex items-center justify-center text-slate-950 font-serif"
+    },
+    "list_item": {
+      "description": "Recent practice sessions list. Strict row layout, bottom borders only. Minimalist.",
+      "style_classes": "flex justify-between items-center py-6 border-b border-slate-200 last:border-0 hover:bg-slate-50 transition-colors"
+    },
+    "massive_button": {
+      "description": "The massive 'Start Practice Session' CTA at the bottom.",
+      "style_classes": "w-full py-8 text-2xl md:text-3xl bg-slate-950 text-white font-serif uppercase tracking-widest hover:bg-slate-900 transition-all hover:-translate-y-1 shadow-2xl mt-12"
+    },
+    "card": {
+      "style_classes": "bg-white border border-slate-200 shadow-sm"
+    },
+    "glassmorphism": {
+      "header_classes": "backdrop-blur-xl bg-white/80 border-b border-slate-200 shadow-sm"
+    }
+  },
+  "motion": {
+    "hover": "transition-all duration-300 ease-out",
+    "entrance": "animate-in fade-in slide-in-from-bottom-4 duration-700"
+  },
+  "media": {
+    "image_urls": {
+      "auth_background": {
+        "url": "https://static.prod-images.emergentagent.com/jobs/2244826e-aed5-41e1-b0db-a113b89c224a/images/873f4c6f1fe9dc88e3aa59e50255ad45a4c8ecc058283342a40e5f7b58b0aefa.png",
+        "description": "Abstract subtle geometric texture for login/loading screens."
+      },
+      "campus_hero": {
+        "url": "https://images.unsplash.com/photo-1774770080552-e68e4dc38bad?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NzV8MHwxfHNlYXJjaHwxfHxidXNpbmVzcyUyMHNjaG9vbCUyMGNhbXB1cyUyMGFyY2hpdGVjdHVyZXxlbnwwfHx8fDE3NzgwNjExNzB8MA&ixlib=rb-4.1.0&q=85",
+        "description": "Modern building interior with view of a clock tower, representing the business school environment."
+      }
+    }
+  },
+  "iconography": {
+    "library": "lucide-react",
+    "style": "light, thin strokes (1.5px), strict monochromatic"
+  },
+  "instructions_to_main_agent": [
+    "Build the Executive Dashboard as the primary landing view upon authentication.",
+    "Place the massive circular indicator front and center at the top. The score inside should use Cormorant Garamond.",
+    "Below the indicator, render the 'recent practice sessions' list. Make it look like an expensive financial ledger—clean, bottom borders, no heavy cards.",
+    "At the very bottom of the page, place the 'Start Practice Session' button. It must span the full width of its container, with immense padding, looking highly authoritative.",
+    "Maintain the 'Old Money Tech' aesthetic: No rounded corners (rounded-none), high contrast, strict black, white, and slate color palette.",
+    "Never use pure black or pure white without a subtle tint or border for depth. Apply 1px borders everywhere cards or surfaces are needed.",
+    "Use Lucide-react for all icons.",
+    "Ensure the layout feels generous. Add p-8 to p-12 spacing to give the content breathing room.",
+    "Use 'data-testid' on all interactive and informational elements (e.g., 'data-testid=\"start-session-button\"')."
+  ]
+}
